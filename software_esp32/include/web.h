@@ -61,6 +61,7 @@ public:
   String getVoltsStatus(VDM_VOLTS_CONFIG voltsConfig); 
   String getNetInfo(VDM_NETWORK_INFO networkInfo); 
   String getNetConfig (VDM_NETWORK_CONFIG netConfig);
+  String getSSIDInfo();
   String getProtConfig (VDM_PROTOCOL_CONFIG protConfig);
   String getValvesConfig (VDM_VALVES_CONFIG valvesConfig);
   String getMotorConfig (MOTOR_CHARS motorConfig);
